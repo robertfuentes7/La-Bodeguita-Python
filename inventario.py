@@ -34,4 +34,3 @@ bodega[2].vender(5)  # Error (No hay suficiente)
 print("\n===== ESTADO FINAL DE BODEGA =====")
 for p in bodega:
     print(f"Producto: {p.nombre} | Stock actualizado: {p.stock}")
-        
